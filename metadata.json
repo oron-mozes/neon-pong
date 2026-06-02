@@ -1,0 +1,6 @@
+{
+  "name": "Neon Pong",
+  "description": "A high-performance retro cyber-pong game with device tilt mechanics, haptic feedback, progressive rally speeds, offline gameplay, persistent tutorials, and a local leaderboard engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
